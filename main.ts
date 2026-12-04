@@ -4,6 +4,7 @@ import { basename, dirname, join } from 'node:path';
 // Ranker for one snapshot: estimate each eligible game's breakout chance from its
 // recent level, sustained growth, staying power and spike shape, then pick the
 // list length with the best expected pass value for the week's drift class.
+// Deterministic by construction: no clocks, no dice.
 
 type Game = {
   id?: unknown;
